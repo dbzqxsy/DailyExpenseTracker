@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="@string/title_alarm_settings">
+        <Preference
+            android:key="prefAlarmSound"
+            android:summary="@string/summary_alarm_sound"
+            android:title="@string/title_alarm_sound" />
+
+        <ListPreference
+            android:defaultValue="10"
+            android:key="prefSnoozeDuration"
+            android:summary="@string/summary_snooze_duration"
+            android:title="@string/title_snooze_duration" />
+
+        <CheckBoxPreference
+            android:key="prefVibration"
+            android:summary="@string/summary_vibration"
+            android:title="@string/title_vibration" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/title_app_icon">
+        <ListPreference
+            android:defaultValue="medium"
+            android:key="prefIconSize"
+            android:summary="@string/summary_icon_size"
+            android:title="@string/title_icon_size" />
+    </PreferenceCategory>
+
+    <ListPreference
+        android:defaultValue="en"
+        android:entries="@array/languageEntries"
+        android:entryValues="@array/languageValues"
+        android:key="prefLang"
+        android:summary="@string/summary_language"
+        android:title="@string/title_language" />
+
+    <ListPreference
+        android:defaultValue="regular"
+        android:entries="@array/fontStyleEntries"
+        android:entryValues="@array/fontStyleValues"
+        android:key="prefFontStyle"
+        android:summary="@string/summary_font_style"
+        android:title="@string/title_font_style" />
+
+    <ListPreference
+        android:defaultValue="medium"
+        android:entries="@array/fontSizeEntries"
+        android:entryValues="@array/fontSizeValues"
+        android:key="prefFontSize"
+        android:summary="@string/summary_font_size"
+        android:title="@string/title_font_size" />
+
+</PreferenceScreen>

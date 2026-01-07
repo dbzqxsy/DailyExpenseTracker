@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">每日记账</string>
+
+    <string name="title_alarm_settings">闹钟设置</string>
+    <string name="title_alarm_sound">闹钟铃声</string>
+    <string name="summary_alarm_sound">选择你喜欢的闹钟声音</string>
+    <string name="title_snooze_duration">贪睡时长</string>
+    <string name="summary_snooze_duration">选择贪睡间隔时间</string>
+    <string name="title_vibration">震动</string>
+    <string name="summary_vibration">开启或关闭震动</string>
+    <string name="title_app_icon">应用图标</string>
+    <string name="title_icon_size">图标大小</string>
+    <string name="summary_icon_size">选择应用图标的大小</string>
+    <string name="title_switch_pref">开关偏好</string>
+    <string name="title_language">语言</string>
+    <string name="summary_language">选择首选语言</string>
+    <string name="title_font_style">字体样式</string>
+    <string name="summary_font_style">选择首选字体样式</string>
+    <string name="title_font_size">字体大小</string>
+    <string name="summary_font_size">选择首选字体大小</string>
+
+
+    <string name="title_set_alarm">设置每日提醒</string>
+    <string name="label_alarm_tag">提醒标签：</string>
+    <string name="btn_save_alarm">保存提醒</string>
+
+
+
+    <string-array name="incomeCategory">
+        <item>零花钱</item>
+        <item>奖金</item>
+        <item>生意收入</item>
+        <item>投资收益</item>
+        <item>工资</item>
+        <item>其他</item>
+    </string-array>
+
+    <string-array name="expenseCategory">
+        <item>日用品</item>
+        <item>餐饮</item>
+        <item>交通</item>
+        <item>账单</item>
+        <item>购物</item>
+        <item>其他</item>
+    </string-array>
+
+    <string-array name="paymentMethod">
+        <item>微信支付</item>
+        <item>支付宝</item>
+        <item>银行卡</item>
+        <item>云闪付</item>
+        <item>现金</item>
+    </string-array>
+
+    <string-array name="languageEntries">
+        <item>英文</item>
+        <item>中文</item>
+    </string-array>
+
+    <string-array name="languageValues">
+        <item>en</item>
+        <item>zh</item>
+    </string-array>
+
+    <string-array name="fontStyleEntries"><item>常规</item><item>加粗</item></string-array>
+    <string-array name="fontStyleValues"><item>regular</item><item>bold</item></string-array>
+    <string-array name="fontSizeEntries"><item>小</item><item>中</item><item>大</item></string-array>
+
+    <string-array name="fontSizeValues"><item>small</item><item>medium</item><item>large</item></string-array>
+    <string name="reg_title">让我们开始吧！</string>
+    <string name="reg_subtitle">创建每日记账账户</string>
+    <string name="reg_full_name">全名</string>
+    <string name="reg_email">电子邮箱</string>
+    <string name="reg_contact">联系电话</string>
+    <string name="reg_gender">性别</string>
+    <string name="gender_male">男</string>
+    <string name="gender_female">女</string>
+    <string name="reg_birthdate">出生日期</string>
+    <string name="reg_password">密码</string>
+    <string name="reg_confirm_pass">确认密码</string>
+    <string name="btn_register">注册</string>
+    <string name="text_already_reg">已经注册？</string>
+    <string name="link_login">登录</string>
+    <string name="title_reports">统计报表</string>
+    <string name="chart_no_data">暂无支出数据，请先记账</string>
+    <string name="chart_center_text">支出构成</string>
+
+    <string name="about_title">关于每日记账</string>
+    <string name="about_description">每日记账是一款旨在帮助您高效管理日常收支的应用程序。</string>
+    <string name="contact_title">联系方式</string>
+    <string name="dev_name">开发者：郭笑雨，焦绪红</string>
+    <string name="dev_email">邮箱：xys912@qq.com</string>
+    <string name="dev_phone">电话：18345234256</string>
+
+    <string name="account_title">用户详情</string>
+    <string name="label_name">姓名</string>
+    <string name="label_email">电子邮箱</string>
+    <string name="label_phone">联系电话</string>
+    <string name="label_gender">性别</string>
+    <string name="label_birthdate">出生日期</string>
+
+    <string name="title_add_category">添加分类</string>
+    <string name="label_category_name">分类名称</string>
+    <string name="btn_add">添加</string>
+    <string name="btn_home">返回主页</string>
+
+    <string name="title_add_expense">添加支出</string>
+    <string name="label_amount">金额</string>
+    <string name="label_category">分类</string>
+    <string name="label_payment">支付方式</string>
+    <string name="label_date">日期</string>
+    <string name="label_notes">备注</string>
+    <string name="btn_add_bill">添加账单图</string>
+
+    <string name="title_add_income">添加收入</string>
+
+    <string name="title_contact_list">联系人列表</string>
+
+    <string name="home_title">主页</string>
+    <string name="menu_add_income">添加收入</string>
+    <string name="menu_add_expense">添加支出</string>
+    <string name="menu_transactions">交易明细</string>
+    <string name="menu_reports">统计报表</string>
+    <string name="menu_accounts">用户详情</string>
+    <string name="menu_about_us">关于我们</string>
+
+    <string name="login_title">欢迎回来！</string>
+    <string name="login_subtitle">登录您的账号</string>
+    <string name="link_forgot_pass">忘记密码？</string>
+    <string name="text_no_account">还没有账号？</string>
+    <string name="link_register">立即注册</string>
+
+    <string name="label_password">密码</string>
+    <string name="btn_login">登录</string>
+
+    <string name="title_expense_stats">支出分类统计</string>
+
+    <string name="title_settings">设置</string>
+
+    <string name="title_todo_list">待办事项</string>
+    <string name="label_task">任务内容</string>
+
+    <string name="title_transactions">交易明细</string>
+
+    <string name="title_view_income">查看收入</string>
+
+    <string name="welcome_sign_in">登录</string>
+    <string name="welcome_sign_up">注册</string>
+    <string name="welcome_slogan">///</string>
+
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+
+    <string name="menu_view_income">查看收入</string>
+    <string name="menu_view_expense">查看支出</string>
+    <string name="menu_add_category">添加分类</string>
+    <string name="menu_todo">待办事项</string>
+    <string name="menu_settings">设置</string>
+    <string name="menu_contact">联系人列表</string>
+    <string name="menu_logout">退出登录</string>
+
+    <string name="title_statistical_center">数据中心</string>
+    <string name="report_category">分类统计</string>
+    <string name="report_monthly">月度趋势</string>
+    <string name="report_yearly">年度总览</string>
+    <string name="report_budget">预算分析</string>
+
+</resources>

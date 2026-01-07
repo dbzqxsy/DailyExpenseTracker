@@ -1,0 +1,27 @@
+pluginManagement {
+    repositories {
+        // 插件镜像
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        // 1. 阿里云镜像 (用于下载 Android 基础库)
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://maven.aliyun.com/repository/google' }
+
+        // 2. 官方仓库 (备选)
+        google()
+        mavenCentral()
+
+        // JitPack 已经被删除了，因为我们改用本地文件了
+    }
+}
+
+rootProject.name = "DailyExpenseTracker"
+include ':app'
